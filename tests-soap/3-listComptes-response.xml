@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<S:Envelope xmlns:S="http://schemas.xmlsoap.org/soap/envelope/">
+  <S:Body>
+    <ns2:listComptesResponse xmlns:ns2="http://soap.enset.ma/">
+      <return>
+        <code>1</code>
+        <solde>5000.0</solde>
+        <dateCreation>2026-12-13T12:14:35.492Z</dateCreation>
+      </return>
+      <return>
+        <code>2</code>
+        <solde>8500.0</solde>
+        <dateCreation>2026-12-13T12:14:35.492Z</dateCreation>
+      </return>
+      <return>
+        <code>3</code>
+        <solde>12000.0</solde>
+        <dateCreation>2026-12-13T12:14:35.492Z</dateCreation>
+      </return>
+    </ns2:listComptesResponse>
+  </S:Body>
+</S:Envelope>

@@ -1,0 +1,8 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:ws="http://soap.enset.ma/">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <ws:getCompte>
+         <code>2</code>
+      </ws:getCompte>
+   </soapenv:Body>
+</soapenv:Envelope>

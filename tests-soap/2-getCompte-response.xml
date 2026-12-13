@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<S:Envelope xmlns:S="http://schemas.xmlsoap.org/soap/envelope/">
+  <S:Body>
+    <ns2:getCompteResponse xmlns:ns2="http://soap.enset.ma/">
+      <return>
+        <code>2</code>
+        <solde>8500.0</solde>
+        <dateCreation>2026-12-13T12:14:35.492Z</dateCreation>
+      </return>
+    </ns2:getCompteResponse>
+  </S:Body>
+</S:Envelope>
