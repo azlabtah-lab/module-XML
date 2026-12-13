@@ -5,6 +5,8 @@ transformations HTML et SVG animé.
 
 ## 1. Arbre XML
 
+Représentation graphique : [meteo-arbre.svg](meteo-arbre.svg)
+
 ```text
 meteo
 └── mesure (date)
