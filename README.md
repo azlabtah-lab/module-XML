@@ -4,9 +4,22 @@ Tableau de bord interactif de gestion des ressources humaines (RH), construit da
 **Tableau Public** à partir du fichier `HR_dataset.xlsx` (feuille `Employees`,
 22 211 employés).
 
-- **Dashboard publié :** *(coller ici le lien Tableau Public)*
-- **Export PDF :** `dashboard-rh.pdf` *(à ajouter après l'export)*
-- **Capture :** `dashboard-rh.png` *(à ajouter)*
+- **Classeur publié sur Tableau Public :** https://public.tableau.com/app/profile/aziz.labtah/viz/DashboardRH-Devoir5ENSET/Effectiftotal
+- **Données :** [`data/HR_dataset.xlsx`](data/HR_dataset.xlsx)
+## État d'avancement
+
+| Élément | État |
+|---|---|
+| KPI 1 – Effectif total (22 211) | ✅ feuille « Effectif total » |
+| KPI 2 – Employés actifs (19 987) | ✅ feuille « Employes actifs » |
+| KPI 3 – Nombre de départements (13) | ✅ feuille « Departements » |
+| Bar chart – Effectif par département (trié, étiquettes) | ✅ feuille « Effectif par departement » |
+| Map chart – Distribution par État (dégradé) | ✅ feuille « Distribution par Etat » |
+| Tree map – Répartition par ville | ⏳ à faire |
+| Line chart – Évolution des recrutements + tendance | ⏳ à faire |
+| Histogramme – Tranches d'âge | ⏳ à faire |
+| Dashboard assemblé + filtrage croisé | ⏳ à faire |
+| Export PDF | ⏳ à faire |
 
 ---
 
